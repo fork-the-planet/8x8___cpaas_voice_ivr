@@ -69,7 +69,7 @@ Each use case can be implemented by customizing the voice prompts and workflow i
   
   1. Clone the repository:
      ```bash
-     git clone https://github.com/harrism04/cpaas_voice_ivr.git
+     git clone https://github.com/8x8/cpaas_voice_ivr.git
      cd cpaas_voice_ivr
      ```
 
@@ -136,8 +136,8 @@ Each use case can be implemented by customizing the voice prompts and workflow i
 
   1. Clone the repository:
      ```bash
-     git clone https://github.com/harrism04/voice_ivr_static.git
-     cd voice_ivr_static
+     git clone https://github.com/8x8/cpaas_voice_ivr.git
+     cd cpaas_voice_ivr
      ```
 
   2. Create and activate a virtual environment:
